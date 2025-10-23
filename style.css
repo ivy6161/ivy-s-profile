@@ -1,0 +1,117 @@
+.body {
+    color: rgb(241, 191, 214);
+}
+
+.title {
+/* center the title*/
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 100px;
+  color: rgb(170, 6, 88);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 45px;
+    margin-bottom: auto;
+  text-align: center;
+  width: 575px;
+  height: 130px;
+  background-color: #ffddf1;
+  position: relative;
+      border: solid;
+      border-width: 5px;
+}
+
+.background {
+  background-image: url("https://i.pinimg.com/originals/07/81/32/0781321f1a63544b77ee0255d8b24d08.gif");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+  -webkit-background-size: cover;
+  -moz-backgroung-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.presentation {
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 70px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 410px;
+  height: 105px;
+  box-sizing: border-box;
+  background-color: #ff6aa3;
+  margin: 30px 80px 20px;
+    border: solid;
+    border-width: 5px;
+}
+
+.hi {
+  position: relative;
+  font-size: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  bottom: 20px;
+  left: 110px;
+  padding: 1em;
+  width: 400px;
+  height: 110px;
+  box-sizing: border-box;
+  background-color: #ff6aa3;
+  margin: 30px 20px 20px;
+    border: solid;
+    border-width: 5px;
+}
+
+.para1{
+
+  text-align: end;
+  position: relative;
+  bottom: 110px;
+  left: 500px;
+  padding: 0.5em;
+  width: 20%;
+  height: 80px;
+  box-sizing: border-box;
+  background-color: #ff6aa3;
+  margin: 30px 20px 20px;
+}
+
+.para3 {
+  text-align: end;
+  position: fixed;
+  bottom: 110px;
+  left: 1450px;
+  padding: 0.5em;
+  width: 20%;
+  height: 80px;
+  box-sizing: border-box;
+  background-color: #fdb6e0;
+  margin: 30px 20px 20px;
+}
+
+div {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    color: rgb(95, 0, 55);
+}
+    
+p {
+  color: rgb(0, 0, 0);
+  font-family: 'Courier New', Courier, monospace;
+  margin: 30px 20px 20px;
+  text-align: end;
+  font-size: 20px;
+  text-align: end;
+  position: relative;
+  bottom: 150px;
+  left: 810px;
+  padding: 0.5em;
+  width: 1000px;
+  height: 80px;
+  box-sizing: content-box;
+  background-color: #fdb6e0;
+  margin: 30px 20px 20px;
+  display: flex;
+  justify-content: center;
+}
